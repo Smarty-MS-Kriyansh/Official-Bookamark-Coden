@@ -6,17 +6,17 @@
 <title>Bookmark Code</title>
 <style>
   :root{
-    --bg-orange: #ff7a00;
+    --bg-pink: #ff4da6;
+    --bg-blue: #4dc8ff;
     --panel-dark: #0b0b0b;
-    --accent-pink: #ff4da6;
-    --neon: #00fff0;
+    --accent-neon: #00fff0;
     --code-glow: rgba(0,255,240,0.18);
-    --box-border: #ffcf5c;
+    --box-border: #70cfff;
   }
 
   html,body{height:100%;margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial;}
   body{
-    background: linear-gradient(180deg,#fff7ed 0%, #ffe9d0 40%, #fff 100%);
+    background: linear-gradient(180deg,#ffe9f9 0%, #d0f0ff 50%, #ffffff 100%);
     display:flex;align-items:center;justify-content:center;padding:30px;
   }
 
@@ -39,7 +39,7 @@
     gap:12px;margin-bottom:16px;
   }
   .title {
-    background: linear-gradient(90deg,#ff4da6,#ff72c9);
+    background: linear-gradient(90deg,#ff4da6,#6f4dff);
     color:#fff;padding:10px 18px;border-radius:10px;font-weight:700;
     box-shadow: 0 8px 24px rgba(255,77,166,0.25), 0 1px 0 rgba(255,255,255,0.08) inset;
     font-size:18px;
@@ -48,12 +48,12 @@
     color:#111;font-weight:700;background:transparent;padding:8px 10px;border-radius:8px;
   }
 
-  /* top-right COPY CODE (red shining) */
+  /* top-right COPY CODE (glow pink-blue) */
   .top-copy {
     position:absolute; right:22px; top:22px;
-    background:linear-gradient(90deg,#ff3b3b,#ff7b3b);
+    background:linear-gradient(90deg,#ff4da6,#4dc8ff);
     color:#fff;padding:10px 14px;border-radius:10px;font-weight:800;cursor:pointer;
-    box-shadow:0 6px 18px rgba(255,59,59,0.28), 0 0 30px rgba(255,123,59,0.15);
+    box-shadow:0 6px 18px rgba(255,77,166,0.3), 0 0 30px rgba(77,200,255,0.25);
     transform:translateZ(0); z-index:40;
     border:2px solid rgba(255,255,255,0.08);
     text-transform:uppercase;
@@ -71,8 +71,8 @@
   /* code panel */
   .code-panel {
     border-radius:12px; padding:18px;
-    background: linear-gradient(180deg, var(--bg-orange), #ff8f3a);
-    box-shadow: 0 12px 40px rgba(255,122,0,0.12), 0 2px 0 rgba(255,255,255,0.04) inset;
+    background: linear-gradient(180deg, var(--bg-pink), var(--bg-blue));
+    box-shadow: 0 12px 40px rgba(255,122,255,0.15), 0 2px 0 rgba(255,255,255,0.04) inset;
     border: 3px solid var(--box-border);
     display:flex; flex-direction:column; gap:12px;
     position:relative; z-index:10;
@@ -87,24 +87,23 @@
 
   pre.code {
     margin:0; font-family: "Source Code Pro", ui-monospace, SFMono-Regular, Menlo, Monaco, monospace;
-    font-size:12.8px; line-height:1.45; color:var(--neon);
+    font-size:12.8px; line-height:1.45; color:var(--accent-neon);
     text-shadow: 0 0 6px rgba(0,255,240,0.22), 0 1px 0 rgba(0,0,0,0.5);
     white-space:pre-wrap; word-wrap:break-word;
   }
 
-  /* footer copy button center-bottom green animated */
+  /* footer copy button center-bottom blue animated */
   .bottom-area {
     display:flex; align-items:center; justify-content:center; gap:12px; margin-top:10px;
   }
   .copy-btn {
-    background: linear-gradient(90deg,#39d353,#12c04a);
-    padding:12px 22px;border-radius:12px;color:#032a12;font-weight:900;
+    background: linear-gradient(90deg,#4dc8ff,#5c9dff);
+    padding:12px 22px;border-radius:12px;color:#001a33;font-weight:900;
     border:0;cursor:pointer;text-transform:uppercase;letter-spacing:1px;
-    box-shadow: 0 10px 30px rgba(18,192,74,0.22), 0 0 40px rgba(18,192,74,0.12);
+    box-shadow: 0 10px 30px rgba(77,200,255,0.22), 0 0 40px rgba(77,200,255,0.12);
     position:relative; overflow:hidden;
   }
   .copy-btn span{position:relative; z-index:3;}
-  /* animated shine */
   .copy-btn::before{
     content:""; position:absolute; left:-40%; top:0; width:40%; height:100%;
     transform:skewX(-20deg); background:linear-gradient(90deg, rgba(255,255,255,0.22), rgba(255,255,255,0));
@@ -117,7 +116,6 @@
     100%{left:120%}
   }
 
-  /* framed outer border around whole code area */
   .big-frame {
     border:4px solid rgba(0,0,0,0.12);
     padding:8px; border-radius:14px; background: linear-gradient(180deg, rgba(255,255,255,0.05), rgba(255,255,255,0));
@@ -133,15 +131,20 @@
     background:rgba(0,0,0,0.6); z-index:90;
   }
   .login-card{
-    background:linear-gradient(180deg,#111316,#0f1620); color:#fff; padding:28px; border-radius:12px;
-    width:90%; max-width:420px; box-shadow:0 30px 80px rgba(0,0,0,0.6); border:2px solid rgba(255,255,255,0.03);
+    background:linear-gradient(180deg,#10121a,#0c1622);
+    color:#fff; padding:28px; border-radius:12px;
+    width:90%; max-width:420px; box-shadow:0 30px 80px rgba(0,0,0,0.6);
+    border:2px solid rgba(255,255,255,0.03);
     text-align:left;
   }
   .login-card h2{ margin:0 0 14px 0; text-align:center; font-size:20px; letter-spacing:0.6px;}
   .field{display:flex; flex-direction:column; gap:6px; margin-bottom:12px;}
   .field input{padding:10px 12px;border-radius:8px;border:1px solid rgba(255,255,255,0.06); background:#0b0f12;color:#fff;}
   .field input::placeholder{color:rgba(255,255,255,0.45);}
-  .getcode { background: linear-gradient(90deg,#ffb238,#ff7a00); color:#111;border:0;padding:10px 14px;border-radius:8px;font-weight:700;cursor:pointer; width:100%; }
+  .getcode {
+    background: linear-gradient(90deg,#6f4dff,#ff4da6);
+    color:#fff;border:0;padding:10px 14px;border-radius:8px;font-weight:700;cursor:pointer; width:100%;
+  }
   .small-note{font-size:12px;color:rgba(255,255,255,0.6); margin-top:8px; text-align:center;}
 
   /* modal popup */
@@ -153,10 +156,9 @@
   }
   .modal.show{display:block;}
   .modal p{margin:12px 0 16px 0;}
-  .modal button{background:#12c04a;color:#042014;border:none;padding:8px 12px;border-radius:8px;font-weight:700; cursor:pointer;}
+  .modal button{background:#4dc8ff;color:#042014;border:none;padding:8px 12px;border-radius:8px;font-weight:700; cursor:pointer;}
   .modal .okgray{background:#444;color:#fff;}
 
-  /* responsive */
   @media (max-width:640px){
     .top-copy{right:12px; top:12px; padding:8px 10px; font-size:12px;}
     .title{font-size:16px;padding:8px 12px;}
@@ -175,15 +177,11 @@
   </div>
 
   <div class="code-panel">
-    <!-- top-right copy -->
     <div class="top-copy" id="topCopyBtn">COPY CODE</div>
-
-    <!-- code block -->
     <div class="code-inner" aria-hidden="false">
       <pre class="code" id="codeDisplay" tabindex="0"></pre>
     </div>
 
-    <!-- bottom copy center -->
     <div class="bottom-area">
       <button class="copy-btn" id="centerCopyBtn"><span>COPY CODE</span></button>
     </div>
@@ -193,7 +191,6 @@
 
 </div>
 
-<!-- login overlay -->
 <div class="overlay" id="loginOverlay">
   <div class="login-card">
     <h2>LOGIN TO GET CODE</h2>
@@ -210,7 +207,6 @@
   </div>
 </div>
 
-<!-- modal -->
 <div class="modal" id="modal">
   <p id="modalText">Modal text</p>
   <div style="display:flex;gap:10px;justify-content:center;">
@@ -219,67 +215,20 @@
   </div>
 </div>
 
-<!-- raw code holder (type text/plain to avoid interpretation) -->
+<!-- raw code holder -->
 <script id="rawCode" type="text/plain">
 javascript:(function(){
-try{
-  const exts=['.m3u8','.mpd','.mp4','.ts','blob:'];
-  let urls=[];
-  function showUI(link){
-    let box=document.createElement('div');
-    Object.assign(box.style,{
-      position:'fixed',bottom:'20px',left:'20px',zIndex:999999,
-      background:'#111',color:'#fff',padding:'10px 15px',
-      borderRadius:'10px',fontFamily:'monospace',fontSize:'13px',
-      boxShadow:'0 0 10px #000',maxWidth:'90%',wordWrap:'break-word'
-    });
-    box.innerHTML = `
-      <div style="margin-bottom:5px;">🎯 <b>Captured:</b> ${link}</div>
-      <button id="copyBtn" style="background:orange;color:#000;border:none;padding:6px 10px;margin-right:5px;border-radius:5px;cursor:pointer;">Copy</button>
-      <button id="openBtn" style="background:#2196F3;color:#fff;border:none;padding:6px 10px;border-radius:5px;cursor:pointer;">Open</button>
-    `;
-    document.body.appendChild(box);
-    box.querySelector('#copyBtn').onclick=()=>{navigator.clipboard.writeText(link);box.querySelector('#copyBtn').innerText='✅ Copied!';};
-    box.querySelector('#openBtn').onclick=()=>{window.open(link,'_blank');};
-  }
-  function detect(url){
-    if(urls.includes(url)) return;
-    urls.push(url);
-    console.log('🎯 Found stream:',url);
-    showUI(url);
-  }
-  new PerformanceObserver((list)=>{
-    list.getEntries().forEach(e=>{
-      exts.forEach(x=>{
-        if(e.name.includes(x)) detect(e.name);
-      });
-    });
-  }).observe({entryTypes:['resource']});
-  const xhrOpen=XMLHttpRequest.prototype.open;
-  XMLHttpRequest.prototype.open=function(_,url){exts.forEach(x=>{if(url&&url.includes(x))detect(url);});return xhrOpen.apply(this,arguments);};
-  const fetchOrig=window.fetch;
-  window.fetch=function(){
-    try{let u=arguments[0];if(typeof u==='string')exts.forEach(x=>{if(u.includes(x))detect(u);});}catch(e){}
-    return fetchOrig.apply(this,arguments);
-  };
-  alert('⚡ Live Stream Detector Started!\nPlay your lecture/video and links will appear automatically.');
-}catch(err){alert('❌ Error: '+err.message);}
-})();
+javascript:(function(){if(document.getElementById('tokenExtBtn')){document.getElementById('tokenExtPanel').style.display='block';return}let btn=document.createElement('div');btn.id='tokenExtBtn';btn.innerHTML='%E2%9A%99%EF%B8%8F';btn.style.cssText='position:fixed;bottom:30px;right:30px;width:60px;height:60px;background:linear-gradient(135deg,#667eea,#764ba2);border-radius:50%;display:flex;align-items:center;justify-content:center;cursor:pointer;z-index:999999;font-size:28px;box-shadow:0%208px%2025px%20rgba(0,0,0,0.3);transition:all%200.3s';btn.onmouseover=()=%3Ebtn.style.transform='scale(1.1)%20rotate(90deg)';btn.onmouseout=()=%3Ebtn.style.transform='scale(1)%20rotate(0deg)';btn.onclick=async()=%3E{let%20panel=document.getElementById('tokenExtPanel');if(panel){panel.style.display=panel.style.display==='none'?'block':'none';return}let%20showPanel=(content)=%3E{panel=document.createElement('div');panel.id='tokenExtPanel';panel.style.cssText='position:fixed;top:50%;left:50%;transform:translate(-50%,-50%);width:90%;max-width:600px;background:white;border-radius:20px;box-shadow:0%2020px%2060px%20rgba(0,0,0,0.4);z-index:1000000;padding:30px;font-family:Arial,sans-serif';panel.innerHTML=content;document.body.appendChild(panel)};showPanel(%60%3Cdiv%20style=%22text-align:center;padding:40px%2020px%22%3E%3Cdiv%20style=%22font-size:48px;margin-bottom:15px%22%3E%E2%8F%B3%3C/div%3E%3Cp%20style=%22color:#667eea;font-size:18px;font-weight:bold;margin:0%22%3EExtracting%20Token...%3C/p%3E%3C/div%3E%60);let%20t=null;let%20isJWT=(str)=%3Estr&&str.startsWith('eyJ')&&str.split('.').length===3;try{Object.keys(localStorage).forEach(k=%3E{if(!t){let%20v=localStorage.getItem(k);if(isJWT(v)){t=v}else{try{let%20parsed=JSON.parse(v);if(parsed.access_token&&isJWT(parsed.access_token)){t=parsed.access_token}else%20if(parsed.token&&isJWT(parsed.token)){t=parsed.token}else%20if(typeof%20parsed==='object'){Object.values(parsed).forEach(val=%3E{if(!t&&isJWT(val)){t=val}})}}catch(e){}}}});}catch(e){}if(!t){try{Object.keys(sessionStorage).forEach(k=%3E{if(!t){let%20v=sessionStorage.getItem(k);if(isJWT(v)){t=v}else{try{let%20parsed=JSON.parse(v);if(parsed.access_token&&isJWT(parsed.access_token)){t=parsed.access_token}else%20if(parsed.token&&isJWT(parsed.token)){t=parsed.token}}catch(e){}}}});}catch(e){}}if(!t){try{document.cookie.split(';').forEach(c=%3E{if(!t){let[n,val]=c.trim().split('=');if(val&&isJWT(decodeURIComponent(val))){t=decodeURIComponent(val)}}})}catch(e){}}if(!t){const%20originalFetch=window.fetch;let%20fetchCount=0;window.fetch=function(...args){fetchCount++;return%20originalFetch.apply(this,args).then(resp=%3E{if(!t&&args[1]?.headers){const%20headers=args[1].headers;['Authorization','authorization','X-Authorization','x-authorization'].forEach(h=%3E{if(!t&&headers[h]){let%20val=headers[h];if(val.startsWith('Bearer%20')){val=val.substring(7)}if(isJWT(val)){t=val}}});}return%20resp})};try{await%20Promise.race([fetch('https://unacademy.com/api/v2/user/me',{credentials:'include'}),fetch('https://unacademy.com/api/v1/user/goals',{credentials:'include'}),new%20Promise(r=%3EsetTimeout(r,2000))]);await%20new%20Promise(r=%3EsetTimeout(r,500))}catch(e){}}if(panel)panel.remove();showPanel(%60%3Cdiv%20style=%22display:flex;justify-content:space-between;align-items:center;margin-bottom:20px%22%3E%3Ch2%20style=%22margin:0;color:#667eea;font-size:24px%22%3E%F0%9F%94%91%20Access%20Token%3C/h2%3E%3Cbutton%20onclick=%22document.getElementById('tokenExtPanel').remove();document.getElementById('tokenExtBtn').remove()%22%20style=%22background:none;border:none;font-size:28px;cursor:pointer;color:#999%22%3E%C3%97%3C/button%3E%3C/div%3E${t?%60%3Cdiv%20style=%22background:#f5f5f5;padding:15px;border-radius:10px;margin-bottom:15px;word-break:break-all;font-family:monospace;font-size:11px;max-height:250px;overflow-y:auto;border:2px%20solid%20#667eea;line-height:1.5%22%3E${t}%3C/div%3E%3Cbutton%20onclick=%22navigator.clipboard.writeText(\%60${t}\%60);this.textContent='%E2%9C%85%20Copied!';this.style.background='#4CAF50';setTimeout(()=%3E{this.textContent='%F0%9F%93%8B%20Copy%20Access%20Token';this.style.background='linear-gradient(135deg,#667eea,#764ba2)'},2000)%22%20style=%22width:100%;padding:15px;background:linear-gradient(135deg,#667eea,#764ba2);color:white;border:none;border-radius:10px;font-size:16px;font-weight:bold;cursor:pointer;margin-bottom:10px%22%3E%F0%9F%93%8B%20Copy%20Access%20Token%3C/button%3E%3Cdiv%20style=%22background:#d4edda;border:1px%20solid%20#28a745;color:#155724;padding:12px;border-radius:8px;font-size:13px;line-height:1.6%22%3E%3Cstrong%3E%E2%9C%85%20Token%20Found!%3C/strong%3E%3Cbr%3EThis%20is%20your%20JWT%20Bearer%20Token.%3Cbr%3EUse%20it%20in%20Authorization%20header.%3C/div%3E%60:%60%3Cdiv%20style=%22text-align:center;padding:40px%2020px%22%3E%3Cdiv%20style=%22font-size:48px;margin-bottom:10px%22%3E%E2%9D%8C%3C/div%3E%3Cp%20style=%22color:#666;margin:0;line-height:1.8;font-size:15px%22%3E%3Cstrong%3EToken%20not%20found!%3C/
 </script>
 
 <script>
 (function(){
-  // Grab the raw code text exactly as user provided
   const rawEl = document.getElementById('rawCode');
   let codeText = rawEl.textContent.trim();
-
-  // put code into visible <pre> safely
   const codeDisplay = document.getElementById('codeDisplay');
-  // show with proper HTML-escaped content
   function escapeHtml(s){return s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');}
   codeDisplay.innerHTML = escapeHtml(codeText);
 
-  // elements
   const overlay = document.getElementById('loginOverlay');
   const username = document.getElementById('username');
   const password = document.getElementById('password');
@@ -290,9 +239,7 @@ try{
   const modalAlt = document.getElementById('modalAlt');
   const topCopyBtn = document.getElementById('topCopyBtn');
   const centerCopyBtn = document.getElementById('centerCopyBtn');
-  const mainContainer = document.getElementById('mainContainer');
 
-  // show modal helper
   function showModal(text, altVisible){
     modalText.textContent = text;
     modal.classList.add('show');
@@ -301,96 +248,36 @@ try{
   }
   function closeModal(){ modal.classList.remove('show'); }
 
-  modalOk.addEventListener('click', function(){
-    closeModal();
-  });
-  modalAlt.addEventListener('click', function(){ closeModal(); });
+  modalOk.addEventListener('click', closeModal);
+  modalAlt.addEventListener('click', closeModal);
 
-  // login validation
   getCodeBtn.addEventListener('click', function(){
     const u = (username.value||'').trim();
     const p = (password.value||'').trim();
 
-    if(!u && !p){
-      showModal("Please Enter First Username & Password.🤡", false);
-      return;
-    }
-    // username must be BROTHER in all caps
-    if(u !== 'BROTHER'){
-      showModal("Please Enter Right Username (Must be All Letters in Capital.😇)", false);
-      return;
-    }
-    // password must be VIP
-    if(p !== 'VIP'){
-      showModal("Please Enter a Genuine Password (Must be All Letters in Capital.🤗)", false);
-      return;
-    }
+    if(!u && !p){ showModal("Please Enter First Username & Password.🤡", false); return; }
+    if(u !== 'BROTHER'){ showModal("Please Enter Right Username (All Caps 😇)", false); return; }
+    if(p !== 'VIP'){ showModal("Please Enter Genuine Password (All Caps 🤗)", false); return; }
 
-    // correct -> hide overlay
     overlay.style.display = 'none';
     showModal("Welcome! Code unlocked. You can COPY CODE now.", false);
   });
 
-  // copy behavior
   function doCopy(){
-    navigator.clipboard.writeText(codeText).then(()=>{
-      // show success popup with Ok Bro
-      showModal("Your Code is Copied Successfully✅🥳", false);
-    }).catch(()=>{
-      // fallback: select & execCommand
+    navigator.clipboard.writeText(codeText).then(()=>{ showModal("Your Code is Copied Successfully✅🥳", false); })
+    .catch(()=>{
       const ta = document.createElement('textarea');
       ta.value = codeText; document.body.appendChild(ta);
-      ta.select(); try{ document.execCommand('copy'); showModal("Your Code is Copied Successfully✅🥳", false);}catch(e){ showModal("Copy failed. Please select and copy manually.", false);} finally{ ta.remove(); }
+      ta.select(); try{ document.execCommand('copy'); showModal("Copied Successfully✅🥳", false);}catch(e){ showModal("Copy failed. Try manually.", false);} finally{ ta.remove(); }
     });
   }
 
-  topCopyBtn.addEventListener('click', function(){ doCopy(); });
-  centerCopyBtn.addEventListener('click', function(){ doCopy(); });
+  topCopyBtn.addEventListener('click', ()=>{ doCopy(); });
+  centerCopyBtn.addEventListener('click', ()=>{ doCopy(); });
 
-  // Make the code block selectable & focusable
-  codeDisplay.addEventListener('dblclick', function(){
-    // on double click, select all
-    const range = document.createRange();
-    range.selectNodeContents(codeDisplay);
-    const sel = window.getSelection();
-    sel.removeAllRanges(); sel.addRange(range);
-  });
-
-  // Accessibility: allow Enter key in login fields to submit
   [username,password].forEach(el=>{
-    el.addEventListener('keydown', function(e){
-      if(e.key === 'Enter') getCodeBtn.click();
-    });
+    el.addEventListener('keydown', e=>{ if(e.key==='Enter') getCodeBtn.click(); });
   });
-
-  // initial focus
-  username.focus();
-
-  // ensure copy buttons indicate copied text briefly
-  function tempCopyFeedback(btn){
-    const old = btn.innerHTML;
-    btn.innerHTML = "✅ Copied!";
-    setTimeout(()=>btn.innerHTML = old, 2500);
-  }
-
-  // Add visual feedback after modal COPY success
-  modalOk.addEventListener('click', function(){
-    // nothing extra: modal closes and returns to main.
-  });
-
-  // Also make the top-right copy button visually respond on click
-  topCopyBtn.addEventListener('click', function(){
-    tempCopyFeedback(topCopyBtn);
-  });
-  centerCopyBtn.addEventListener('click', function(){
-    tempCopyFeedback(centerCopyBtn);
-  });
-
-  // Make outer container keyboard friendly: Esc closes modal
-  document.addEventListener('keydown', function(e){
-    if(e.key === 'Escape'){ closeModal(); }
-  });
-
 })();
 </script>
 </body>
